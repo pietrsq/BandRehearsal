@@ -1,0 +1,47 @@
+[
+  {
+    "id": "seed-1",
+    "title": "Drain You",
+    "artist": "Nirvana",
+    "bpm": 134,
+    "key": "A",
+    "notes": "Acertar a dinâmica antes do refrão",
+    "isRehearsed": false
+  },
+  {
+    "id": "seed-2",
+    "title": "Interstate Love Song",
+    "artist": "Stone Temple Pilots",
+    "bpm": 84,
+    "key": "E",
+    "notes": "Revisar entrada da segunda guitarra",
+    "isRehearsed": true
+  },
+  {
+    "id": "seed-3",
+    "title": "Black Hole Sun",
+    "artist": "Soundgarden",
+    "bpm": 105,
+    "key": "G",
+    "notes": null,
+    "isRehearsed": false
+  },
+  {
+    "id": "seed-4",
+    "title": "Would?",
+    "artist": "Alice in Chains",
+    "bpm": 101,
+    "key": "F#",
+    "notes": "Treinar virada antes do último refrão",
+    "isRehearsed": false
+  },
+  {
+    "id": "seed-5",
+    "title": "Lithium",
+    "artist": "Nirvana",
+    "bpm": null,
+    "key": null,
+    "notes": null,
+    "isRehearsed": false
+  }
+]

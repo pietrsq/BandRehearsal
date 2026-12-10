@@ -1,0 +1,20 @@
+# Gradle / Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+app/build
+.kotlin/
+
+# Configuração local do JDK (gerada por updateDaemonJvm; prende o projeto ao JDK da sua máquina)
+/gradle/gradle-daemon-jvm.properties
+
+# Credenciais e dados sensíveis (nunca versionar)
+/secrets.properties
+*.jks
+*.keystore

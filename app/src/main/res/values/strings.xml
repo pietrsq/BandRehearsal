@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">BandRehearsal</string>
+
+    <!-- Lista -->
+    <string name="list_title">Repertório do ensaio</string>
+    <string name="list_count">%1$d música(s) no repertório</string>
+    <string name="action_reload">Recarregar repertório</string>
+    <string name="action_more_options">Mais opções</string>
+    <string name="action_simulate_error">Simular erro de carregamento</string>
+    <string name="action_clear_all">Esvaziar repertório</string>
+    <string name="action_restore_initial">Restaurar repertório inicial</string>
+    <string name="action_add_song">Adicionar música</string>
+    <string name="action_delete_song">Remover música</string>
+    <string name="action_back">Voltar</string>
+    <string name="action_retry">Tentar novamente</string>
+
+    <!-- Estados -->
+    <string name="loading_songs">Carregando repertório…</string>
+    <string name="empty_title">Nenhuma música no repertório</string>
+    <string name="empty_message">Adicione uma música com o botão + ou restaure o repertório inicial.</string>
+    <string name="error_title">Algo deu errado</string>
+    <string name="error_unreadable">Não foi possível ler os dados salvos.</string>
+    <string name="error_corrupted">Os dados salvos estão corrompidos. Restaure o repertório inicial para continuar.</string>
+    <string name="error_simulated">Erro simulado para demonstração. Toque em tentar novamente.</string>
+    <string name="error_save_failed">Não foi possível salvar as alterações.</string>
+
+    <!-- Música (valores opcionais) -->
+    <string name="song_key_format">Tom: %1$s</string>
+    <string name="song_key_undefined">Tom não informado</string>
+    <string name="song_bpm_format">%1$d BPM</string>
+    <string name="song_bpm_undefined">BPM não definido</string>
+    <string name="song_notes_empty">Sem anotações para esta música</string>
+    <string name="song_rehearsed">Ensaiada</string>
+
+    <!-- Detalhes / metrônomo -->
+    <string name="detail_title_fallback">Detalhes da música</string>
+    <string name="detail_not_found">Música não encontrada.</string>
+    <string name="detail_artist_format">Artista: %1$s</string>
+    <string name="metronome_title">Metrônomo</string>
+    <string name="metronome_default_hint">BPM não definido — usando %1$d BPM</string>
+    <string name="metronome_start">Iniciar</string>
+    <string name="metronome_stop">Parar</string>
+    <string name="metronome_decrease">BPM −</string>
+    <string name="metronome_increase">BPM +</string>
+    <string name="field_bpm">BPM (opcional)</string>
+    <string name="field_bpm_error">Informe um valor entre %1$d e %2$d.</string>
+    <string name="field_notes">Anotações do ensaio (opcional)</string>
+    <string name="field_rehearsed">Música ensaiada</string>
+    <string name="action_save">Salvar alterações</string>
+
+    <!-- Nova música -->
+    <string name="add_title">Nova música</string>
+    <string name="field_title_required">Título *</string>
+    <string name="field_artist_required">Banda / artista *</string>
+    <string name="field_key">Tom (opcional)</string>
+    <string name="action_add_to_setlist">Adicionar ao repertório</string>
+</resources>
